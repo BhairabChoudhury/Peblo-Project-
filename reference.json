@@ -1,0 +1,25 @@
+{
+  "sections": ["Featured", "Trending Now", "Popular on Peblo", "New Releases"],
+  "categories": ["Kids", "Animation", "Documentary", "Drama", "Comedy", "Action"],
+  "languages": ["en", "hi", "es", "fr"],
+  "artwork": {
+    "poster": {
+      "aspect_ratio": "2:3",
+      "width": 600,
+      "height": 900,
+      "max_size_kb": 200
+    },
+    "banner": {
+      "aspect_ratio": "16:9",
+      "width": 1280,
+      "height": 720,
+      "max_size_kb": 200
+    },
+    "thumbnail": {
+      "aspect_ratio": "16:9",
+      "width": 640,
+      "height": 360,
+      "max_size_kb": 200
+    }
+  }
+}

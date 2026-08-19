@@ -1,0 +1,169 @@
+[
+  {
+    "title": "Moti's Many Lives",
+    "synopsis": "An animated series exploring the adventures of Moti across various Indian states.",
+    "section": "Trending Now",
+    "category": "Kids",
+    "status": "published",
+    "seasons": [
+      {
+        "season_number": 0,
+        "title": "Trailers & Teasers",
+        "episodes": [
+          {
+            "title": "Official Trailer",
+            "episode_number": 1,
+            "content_group": "moti_trailer_1",
+            "language": "en",
+            "status": "published",
+            "duration": 90,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/moti_trailer_thumb.jpg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "season_number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "title": "Moti in Rajasthan",
+            "episode_number": 1,
+            "content_group": "moti_ep1",
+            "language": "en",
+            "status": "published",
+            "duration": 600,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/moti_ep1_thumb.jpg"
+              },
+              {
+                "type": "poster",
+                "filepath": "assets/moti_ep1_poster.jpg"
+              }
+            ]
+          },
+          {
+            "title": "Moti in Rajasthan - Hindi",
+            "episode_number": 1,
+            "content_group": "moti_ep1",
+            "language": "hi",
+            "status": "published",
+            "duration": 610,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/moti_ep1_thumb_hi.jpg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Banyan Dadi's Tales",
+    "synopsis": "Folk stories and ancient wisdom narrated by Banyan Dadi.",
+    "section": null,
+    "category": "Animation",
+    "status": "published",
+    "seasons": [
+      {
+        "season_number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "title": "The Honest Woodcutter",
+            "episode_number": 1,
+            "content_group": "banyan_ep1",
+            "language": "en",
+            "status": "published",
+            "duration": null,
+            "artworks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Tiny Adventures",
+    "synopsis": "Stories of little creatures doing big things.",
+    "section": "Popular on Peblo",
+    "category": "Kids",
+    "status": "published",
+    "seasons": [
+      {
+        "season_number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "title": "Adventure English 1",
+            "episode_number": 1,
+            "content_group": "cg_adv1",
+            "language": "en",
+            "status": "published",
+            "duration": 600,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/adv_ep1_thumb.jpg"
+              }
+            ]
+          },
+          {
+            "title": "Adventure English 2 (Duplicate)",
+            "episode_number": 2,
+            "content_group": "cg_adv1",
+            "language": "en",
+            "status": "published",
+            "duration": 620,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/adv_ep2_thumb.jpg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mystery Valley",
+    "synopsis": "Behind-the-scenes documentary about the hidden valleys of Himalayas.",
+    "section": "Featured",
+    "category": "Documentary",
+    "status": "published",
+    "seasons": [
+      {
+        "season_number": 1,
+        "title": "Season 1",
+        "episodes": [
+          {
+            "title": "The Lost Caves",
+            "episode_number": 1,
+            "content_group": "mystery_ep1",
+            "language": "en",
+            "status": "published",
+            "duration": 1200,
+            "artworks": [
+              {
+                "type": "thumbnail",
+                "filepath": "assets/mystery_ep1_thumb_invalid_aspect.jpg"
+              },
+              {
+                "type": "poster",
+                "filepath": "assets/mystery_ep1_poster_oversized.jpg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
